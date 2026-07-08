@@ -1,0 +1,8 @@
+{
+  "name": "3D Air Cargo ULD Loader",
+  "description": "Professional 3D cargo loading planner and weight-distribution optimizer for IATA Unit Load Devices (ULDs) across commercial and freighter aircraft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
